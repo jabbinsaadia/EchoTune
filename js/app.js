@@ -1,11 +1,4 @@
-// =====================================
-// ECHOTUNE - MAIN JAVASCRIPT
-// =====================================
-
-
-// =====================================
 // NAVBAR SCROLL
-// =====================================
 
 window.addEventListener("scroll", () => {
 
@@ -17,10 +10,7 @@ window.addEventListener("scroll", () => {
 
 });
 
-
-// =====================================
 // ELEMENTS
-// =====================================
 
 const filterButtons = document.querySelectorAll(".filter-btn");
 const songItems = document.querySelectorAll(".song-item");
@@ -46,9 +36,8 @@ const nextBtn = playerIcons
     : null;
 
 
-// =====================================
 // SEARCH + FILTER
-// =====================================
+
 
 let currentFilter = "All";
 let currentSearch = "";
@@ -83,10 +72,7 @@ function filterAndSearchSongs() {
 
 }
 
-
-// =====================================
 // GENRE FILTER
-// =====================================
 
 filterButtons.forEach(button => {
 
@@ -106,10 +92,7 @@ filterButtons.forEach(button => {
 
 });
 
-
-// =====================================
 // LIVE SEARCH
-// =====================================
 
 if (searchInput) {
 
@@ -125,20 +108,13 @@ if (searchInput) {
 
 }
 
-
-// =====================================
 // FAVORITES
-// =====================================
 
 const favoritesLink = document.getElementById("favoritesLink");
 
 let showingFavorites = false;
 
-
-// =====================================
 // FAVORITE TOGGLE
-// =====================================
-
 heartIcons.forEach(icon => {
 
     icon.addEventListener("click", function (e) {
@@ -156,10 +132,7 @@ heartIcons.forEach(icon => {
 
 });
 
-
-// =====================================
 // SHOW FAVORITES
-// =====================================
 
 function showFavoriteSongs() {
 
@@ -201,10 +174,7 @@ function showFavoriteSongs() {
 
 }
 
-
-// =====================================
 // SHOW ALL SONGS
-// =====================================
 
 function showAllSongs() {
 
@@ -221,9 +191,7 @@ function showAllSongs() {
 
 }
 
-// =====================================
 // FAVORITES NAVIGATION
-// =====================================
 
 if (favoritesLink) {
 
@@ -233,10 +201,7 @@ if (favoritesLink) {
 
 }
 
-
-// =====================================
 // DISCOVER NAVIGATION
-// =====================================
 
 const discoverLink =
     document.getElementById("discoverLink");
@@ -248,9 +213,7 @@ if (discoverLink) {
     });
 
 }
-// =====================================
 // MUSIC PLAYER
-// =====================================
 
 const trendingSongs = [...songItems];
 
@@ -258,10 +221,7 @@ let currentSongIndex = 0;
 let isPlaying = false;
 let progressTimer = null;
 
-
-// =====================================
 // UPDATE PLAY ICON
-// =====================================
 
 function updatePlayIcon() {
 
@@ -281,10 +241,7 @@ function updatePlayIcon() {
 
 }
 
-
-// =====================================
 // LOAD SONG
-// =====================================
 
 function loadSong(index) {
 
@@ -350,10 +307,7 @@ function loadSong(index) {
 
 }
 
-
-// =====================================
 // PLAY
-// =====================================
 
 function playSong() {
 
@@ -386,9 +340,9 @@ function playSong() {
 
 }
 
-// =====================================
+
 // PAUSE
-// =====================================
+
 function pauseSong() {
 
     if (audioPlayer) {
@@ -401,10 +355,7 @@ function pauseSong() {
 
 }
 
-
-// =====================================
 // TOGGLE PLAY / PAUSE
-// =====================================
 
 function togglePlay() {
 
@@ -420,10 +371,7 @@ function togglePlay() {
 
 }
 
-
-// =====================================
 // REAL AUDIO PROGRESS
-// =====================================
 
 function updateProgress() {
 
@@ -440,10 +388,7 @@ function updateProgress() {
 
 }
 
-
-// =====================================
 // AUDIO ENDED
-// =====================================
 
 if (audioPlayer) {
 
@@ -461,9 +406,7 @@ if (audioPlayer) {
 
 }
 
-// =====================================
 // NEXT SONG
-// =====================================
 
 function nextSong() {
 
@@ -481,10 +424,7 @@ function nextSong() {
 
 }
 
-
-// =====================================
 // PREVIOUS SONG
-// =====================================
 
 function previousSong() {
 
@@ -502,10 +442,7 @@ function previousSong() {
 
 }
 
-
-// =====================================
 // PLAYER CONTROLS
-// =====================================
 
 if (playIcon) {
 
@@ -527,10 +464,7 @@ if (previousBtn) {
 
 }
 
-
-// =====================================
 // TRENDING SONG PLAY BUTTONS
-// =====================================
 
 trendingSongs.forEach((song, index) => {
 
@@ -552,16 +486,11 @@ trendingSongs.forEach((song, index) => {
 
 });
 
-
-// =====================================
 // INITIAL PLAYER
-// =====================================
 
 loadSong(0);
 
-// =====================================
 // ARTIST FOLLOW BUTTONS
-// =====================================
 
 const followButtons = document.querySelectorAll(".follow-btn");
 
@@ -587,10 +516,7 @@ followButtons.forEach(button => {
 
 });
 
-
-// =====================================
 // ARTIST PLAY BUTTONS
-// =====================================
 
 const artistPlayButtons = document.querySelectorAll(".artist-play");
 
@@ -636,9 +562,7 @@ artistPlayButtons.forEach(button => {
 
 });
 
-// =====================================
 // PLAYLIST API SEARCH
-// =====================================
 
 async function playPlaylist(playlistName) {
 
@@ -730,10 +654,7 @@ async function playPlaylist(playlistName) {
 
 }
 
-
-// =====================================
 // PLAYLIST PLAY BUTTONS
-// =====================================
 
 const playlistPlayButtons =
     document.querySelectorAll(".playlist-card .play-btn");
@@ -761,10 +682,7 @@ playlistPlayButtons.forEach(button => {
     });
 
 });
-
-// =====================================
 // THEME TOGGLE
-// =====================================
 
 const themeButton = document.querySelector(".icon-btn");
 const themeIcon = themeButton?.querySelector("i");
@@ -793,10 +711,7 @@ if (themeButton && themeIcon) {
     });
 
 }
-
-// =====================================
 // NEWSLETTER FORM
-// =====================================
 
 const newsletterForm =
     document.querySelector(".newsletter");
@@ -846,10 +761,7 @@ if (newsletterForm && newsletterInput) {
     });
 
 }
-
-// =====================================
 // ITUNES MUSIC API
-// =====================================
 
 async function loadMusicAPI() {
 
@@ -900,10 +812,7 @@ async function loadMusicAPI() {
     }
 }
 
-
-// =====================================
 // UPDATE EXISTING SONG CARDS
-// =====================================
 
 function updateSongCards() {
 
@@ -914,8 +823,6 @@ function updateSongCards() {
         const apiSong = apiSongs[index];
 
         if (!apiSong) return;
-
-
         // API data
 
         const title =
@@ -939,8 +846,6 @@ function updateSongCards() {
         ];
 
         const genre = genres[index];
-
-
         // Update data attributes
 
         song.dataset.title = title;
@@ -948,8 +853,6 @@ function updateSongCards() {
         song.dataset.image = image;
         song.dataset.genre = genre;
         song.dataset.preview = apiSong.previewUrl || "";
-
-
         // Update image
 
         const imageElement =
@@ -961,8 +864,6 @@ function updateSongCards() {
             imageElement.alt = title;
 
         }
-
-
         // Update title
 
         const titleElement =
@@ -973,8 +874,6 @@ function updateSongCards() {
             titleElement.textContent = title;
 
         }
-
-
         // Update artist
 
         const artistElement =
@@ -985,8 +884,6 @@ function updateSongCards() {
             artistElement.textContent = artist;
 
         }
-
-
         // Update genre
 
         const genreElement =
@@ -1001,11 +898,6 @@ function updateSongCards() {
     });
 
 }
-
-
-
-// =====================================
 // LOAD MUSIC
-// =====================================
 
 loadMusicAPI();
