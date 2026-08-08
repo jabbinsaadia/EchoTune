@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website Title -->
+    <title>EchoTune | Feel Every Beat</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/animation.css">
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <link rel="stylesheet" href="./css/responsive.css">
+
+</head>
+
+<body>
+    <!--Navbar Start-->
+
+    <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand logo" href="#">
+                <i class="bi bi-soundwave"></i>
+                EchoTune
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbar">
+                <i class="bi bi-list"></i>
+            </button>
+           <div class="collapse navbar-collapse" id="navbar">
+    <ul class="navbar-nav mx-auto">
+
+        <li class="nav-item">
+            <a href="#home" class="nav-link active">Home</a>
+        </li>
+
+        <li class="nav-item">
+            <a href="#trending" class="nav-link" id="discoverLink">
+                Discover
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a href="#searchInput" class="nav-link">
+                Search
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a href="#playlists" class="nav-link">
+                Playlists
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a href="#trending" class="nav-link" id="favoritesLink">
+                Favorites
+            </a>
+        </li>
+
+    </ul>
+</div>
+                <!-- Right Side -->
+                <div class="nav-right d-flex align-items-center gap-3">
+
+                    <div class="search-box">
+                        <i class="bi bi-search"></i>
+                        <input type="text" id="searchInput" placeholder="Search songs...">
+                    </div>
+
+                    <button class="icon-btn">
+                        <i class="bi bi-moon-stars"></i>
+                    </button>
+
+                    <a href="#" class="login-btn">
+                        Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!--Navbar End-->
+
+    <!-- HERO SECTION-->
+
+    <section class="hero" id="home">
+        <!-- Background Effects -->
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+
+        <div class="blur-circle blur-1"></div>
+        <div class="blur-circle blur-2"></div>
+
+        <div class="grid-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Left -->
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <span class="hero-badge">
+                            <i class="bi bi-music-note-beamed"></i>
+                            Music For Everyone
+                        </span>
+                        <h1>
+                            Feel Every Beat.
+                            <span>Music That Matches</span>
+                            Your Mood.
+                        </h1>
+                        <p>
+                            Discover millions of songs, curated playlists,
+                            and your perfect vibe with a beautiful
+                            modern music experience.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#" class="primary-btn">
+                                <i class="bi bi-play-fill"></i>
+                                Start Listening
+                            </a>
+                            <a href="#" class="secondary-btn">
+                                Explore Music
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right -->
+                <div class="col-lg-6">
+                    <div class="player-card">
+                        <audio id="audioPlayer"></audio>
+                        <img id="playerImage" src="assets/images/album.jpg" alt="Album">
+                        <h4 id="playerTitle">Midnight Dreams</h4>
+                        <p id="playerArtist">Echo Artist</p>
+                        <div class="progress-line">
+                            <span id="playerProgress"></span>
+                        </div>
+                        <div class="player-icons">
+                            <i class="bi bi-skip-backward-fill"></i>
+                            <i class="bi bi-play-circle-fill play-icon"></i>
+                            <i class="bi bi-skip-forward-fill"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!--==============================
+        TRENDING SONGS START
+================================-->
+
+    <section class="trending " id="trending">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="trending-header">
+
+                <div>
+
+                    <span class="badge-chip">
+                        <i class="bi bi-fire"></i>
+                        Trending Music
+                    </span>
+
+                    <h2 class="section-title">
+                        Discover What's
+                        <span>Trending Now</span>
+                    </h2>
+
+                    <p class="section-text">
+                        Explore the hottest tracks loved by millions worldwide.
+                    </p>
+
+                </div>
+
+                <a href="#" class="primary-btn">
+                    View All
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="All">All</button>
+
+                <button class="filter-btn" data-filter="Pop">Pop</button>
+
+                <button class="filter-btn" data-filter="Rock">Rock</button>
+
+                <button class="filter-btn" data-filter="Hip Hop">Hip Hop</button>
+
+                <button class="filter-btn" data-filter="Chill">Chill</button>
+
+            </div>
+            <!-- Songs -->
+
+            <div class="row g-4">
+                <!-- Song 1 -->
+
+                <div class="col-lg-4 col-md-6 song-item" data-genre="Pop" data-title="Midnight Dreams"
+                    data-artist="Echo Artist" data-image="assets/images/song-1.jpg">
+                    <div class="song-card glass-card">
+                        <div class="song-image">
+                            <img src="assets/images/song-1.jpg" alt="Song">
+                            <div class="song-overlay"></div>
+                            <span class="song-number"> #01 </span>
+                            <button class="play-btn">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="song-content">
+                            <div class="song-info">
+                                <div>
+                                    <h5>Midnight Dreams</h5>
+
+                                    <p>Echo Artist</p>
+                                </div>
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <div class="song-footer">
+                                <span class="genre">Pop</span>
+                                <span>3:42</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Song 2 -->
+                <div class="col-lg-4 col-md-6 song-item" data-genre="Chill" data-title="Ocean Waves" data-artist="Luna"
+                    data-image="assets/images/song-2.jpg">
+                    <div class="song-card glass-card">
+                        <div class="song-image">
+                            <img src="assets/images/song-2.jpg" alt="Song">
+                            <div class="song-overlay"></div>
+                            <span class="song-number">#02</span>
+                            <button class="play-btn">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="song-content">
+                            <div class="song-info">
+                                <div>
+                                    <h5>Ocean Waves</h5>
+                                    <p>Luna</p>
+                                </div>
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <div class="song-footer">
+                                <span class="genre">Chill</span>
+                                <span>4:18</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Song 3 -->
+                <div class="col-lg-4 col-md-6 song-item" data-genre="Rock" data-title="Skyline" data-artist="Nova"
+                    data-image="assets/images/song-3.jpg">
+                    <div class="song-card glass-card">
+                        <div class="song-image">
+                            <img src="assets/images/song-3.jpg" alt="Song">
+                            <div class="song-overlay"></div>
+                            <span class="song-number">#03</span>
+                            <button class="play-btn">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="song-content">
+                            <div class="song-info">
+                                <div>
+                                    <h5>Skyline</h5>
+                                    <p>Nova</p>
+                                </div>
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <div class="song-footer">
+                                <span class="genre">Rock</span>
+                                <span>3:55</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Song 4 -->
+                <div class="col-lg-4 col-md-6 song-item" data-genre="Hip Hop" data-title="Neon Lights"
+                    data-artist="Aurora" data-image="assets/images/song-4.jpg">
+                    <div class="song-card glass-card">
+                        <div class="song-image">
+                            <img src="assets/images/song-4.jpg" alt="Song">
+                            <div class="song-overlay"></div>
+                            <span class="song-number">#04</span>
+                            <button class="play-btn">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="song-content">
+                            <div class="song-info">
+                                <div>
+                                    <h5>Neon Lights</h5>
+                                    <p>Aurora</p>
+                                </div>
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <div class="song-footer">
+                                <span class="genre">Hip Hop</span>
+                                <span>2:58</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Song 5 -->
+                <div class="col-lg-4 col-md-6 song-item" data-genre="Pop" data-title="Night Drive" data-artist="Vision"
+                    data-image="assets/images/song-5.jpg">
+                    <div class="song-card glass-card">
+                        <div class="song-image">
+                            <img src="assets/images/song-5.jpg" alt="Song">
+                            <div class="song-overlay"></div>
+                            <span class="song-number">#05</span>
+                            <button class="play-btn">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="song-content">
+                            <div class="song-info">
+                                <div>
+                                    <h5>Night Drive</h5>
+                                    <p>Vision</p>
+                                </div>
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <div class="song-footer">
+                                <span class="genre">Pop</span>
+                                <span>3:31</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Song 6 -->
+                <div class="col-lg-4 col-md-6 song-item" data-genre="Chill" data-title="After Sunset"
+                    data-artist="Zenith" data-image="assets/images/song-6.jpg">
+                    <div class="song-card glass-card">
+                        <div class="song-image">
+                            <img src="assets/images/song-6.jpg" alt="Song">
+                            <div class="song-overlay"></div>
+                            <span class="song-number">#06</span>
+                            <button class="play-btn">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="song-content">
+                            <div class="song-info">
+                                <div>
+                                    <h5>After Sunset</h5>
+                                    <p>Zenith</p>
+                                </div>
+                                <i class="bi bi-heart"></i>
+                            </div>
+                            <div class="song-footer">
+                                <span class="genre">Chill</span>
+                                <span>4:02</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Song cards ka complete container -->
+        </div>
+
+        <!-- Empty Favorites -->
+        <div id="emptyFavorites" class="empty-favorites text-center">
+            <i class="bi bi-heart"></i>
+            <h4>No Favorite Songs Yet</h4>
+            <p>Click the heart icon to add songs to your favorites.</p>
+        </div>
+
+        </div>
+    </section>
+
+
+    <!--TRENDING SONGS END-->
+    <!--================================
+        FEATURED PLAYLISTS
+=================================-->
+
+    <section class="featured-playlists py-5" id="playlists">
+        <div class="container">
+
+            <!-- Section Header -->
+            <div class="trending-header">
+                <div>
+                    <span class="badge-chip">
+                        <i class="bi bi-music-note-list"></i>
+                        Curated Collections
+                    </span>
+                    <h2 class="section-title">
+                        Featured
+                        <span>Playlists</span>
+                    </h2>
+                    <p class="section-text">
+                        Discover handpicked playlists designed for every mood,
+                        every moment, and every journey.
+                    </p>
+                </div>
+                <a href="#" class="primary-btn">
+                    View All
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+            <!-- Playlist Cards -->
+            <div class="row g-4">
+                <!-- Playlist 1 -->
+                <div class="col-lg-6 col-xl-3 col-md-6">
+                    <div class="playlist-card glass-card">
+                        <div class="playlist-image">
+                            <img src="assets/images/playlist-1.jpg" alt="Chill Vibes">
+
+                            <div class="song-overlay"></div>
+                            <button class="play-btn">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="playlist-content">
+                            <span class="playlist-tag">
+                                Chill
+                            </span>
+                            <h5>Chill Vibes</h5>
+                            <p>
+                                Relax with smooth beats and peaceful melodies.
+                            </p>
+                            <div class="playlist-footer">
+                                <small>
+                                    <i class="bi bi-music-note-beamed"></i>
+                                    35 Songs
+                                </small>
+                                <small>
+                                    <i class="bi bi-heart-fill"></i>
+                                    12.4K
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Playlist 2 -->
+                <div class="col-lg-6 col-xl-3 col-md-6">
+                    <div class="playlist-card glass-card">
+                        <div class="playlist-image">
+                            <img src="assets/images/playlist-2.jpg" alt="Workout Hits">
+                            <div class="song-overlay"></div>
+                            <button class="play-btn">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="playlist-content">
+                            <span class="playlist-tag">
+                                Workout
+                            </span>
+                            <h5>Workout Hits</h5>
+                            <p>
+                                High-energy tracks to keep you moving.
+                            </p>
+                            <div class="playlist-footer">
+                                <small>
+                                    <i class="bi bi-music-note-beamed"></i>
+                                    42 Songs
+                                </small>
+                                <small>
+                                    <i class="bi bi-heart-fill"></i>
+                                    21K
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Playlist 3 -->
+                <div class="col-lg-6 col-xl-3 col-md-6">
+                    <div class="playlist-card glass-card">
+                        <div class="playlist-image">
+                            <img src="assets/images/playlist-3.jpg" alt="Road Trip">
+                            <div class="song-overlay"></div>
+
+                            <button class="play-btn">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="playlist-content">
+                            <span class="playlist-tag">
+                                Travel
+                            </span>
+                            <h5>Road Trip</h5>
+                            <p>
+                                Perfect songs for long drives and adventures.
+                            </p>
+                            <div class="playlist-footer">
+                                <small>
+                                    <i class="bi bi-music-note-beamed"></i>
+                                    50 Songs
+                                </small>
+                                <small>
+                                    <i class="bi bi-heart-fill"></i>
+                                    18K
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Playlist 4 -->
+                <div class="col-lg-6 col-xl-3 col-md-6">
+                    <div class="playlist-card glass-card">
+                        <div class="playlist-image">
+                            <img src="assets/images/playlist-4.jpg" alt="Late Night">
+                            <div class="song-overlay"></div>
+                            <button class="play-btn">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                        </div>
+                        <div class="playlist-content">
+                            <span class="playlist-tag">
+                                Night
+                            </span>
+                            <h5>Late Night</h5>
+                            <p>
+                                Calm and atmospheric music for late evenings.
+                            </p>
+                            <div class="playlist-footer">
+                                <small>
+                                    <i class="bi bi-music-note-beamed"></i>
+                                    28 Songs
+                                </small>
+                                <small>
+                                    <i class="bi bi-heart-fill"></i>
+                                    15K
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--================================
+        TOP ARTISTS
+=================================-->
+
+    <section class="top-artists py-5" id="artists">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="trending-header">
+                <div>
+                    <span class="badge-chip">
+                        <i class="bi bi-mic-fill"></i>
+                        Popular Artists
+                    </span>
+                    <h2 class="section-title">
+                        Meet The
+                        <span>Top Artists</span>
+                    </h2>
+                    <p class="section-text">
+                        Discover the artists behind today's biggest hits and timeless classics.
+                    </p>
+                </div>
+                <a href="#" class="primary-btn">
+                    View All
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+            <div class="row g-4">
+                <!-- Artist 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="artist-card glass-card">
+
+                        <div class="artist-image">
+                            <img src="assets/images/artist-1.jpg" alt="Aurora">
+
+                            <span class="verified-badge">
+                                <i class="bi bi-patch-check-fill"></i>
+                            </span>
+                        </div>
+
+                        <div class="artist-content">
+
+                            <h5>Aurora</h5>
+
+                            <p>12.8M Monthly Listeners</p>
+
+                            <div class="artist-footer">
+
+                                <button class="follow-btn">
+                                    Follow
+                                </button>
+
+                                <button class="artist-play">
+                                    <i class="bi bi-play-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="artist-card glass-card">
+
+                        <div class="artist-image">
+                            <img src="assets/images/artist-2.jpg" alt="Nova">
+
+                            <span class="verified-badge">
+                                <i class="bi bi-patch-check-fill"></i>
+                            </span>
+                        </div>
+
+                        <div class="artist-content">
+
+                            <h5>Nova</h5>
+
+                            <p>9.6M Monthly Listeners</p>
+
+                            <div class="artist-footer">
+
+                                <button class="follow-btn">
+                                    Follow
+                                </button>
+
+                                <button class="artist-play">
+                                    <i class="bi bi-play-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="artist-card glass-card">
+
+                        <div class="artist-image">
+                            <img src="assets/images/artist-3.jpg" alt="Echo">
+
+                            <span class="verified-badge">
+                                <i class="bi bi-patch-check-fill"></i>
+                            </span>
+                        </div>
+
+                        <div class="artist-content">
+
+                            <h5>Echo</h5>
+
+                            <p>15.3M Monthly Listeners</p>
+
+                            <div class="artist-footer">
+
+                                <button class="follow-btn">
+                                    Follow
+                                </button>
+
+                                <button class="artist-play">
+                                    <i class="bi bi-play-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artist 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="artist-card glass-card">
+
+                        <div class="artist-image">
+                            <img src="assets/images/artist-4.jpg" alt="Zenith">
+
+                            <span class="verified-badge">
+                                <i class="bi bi-patch-check-fill"></i>
+                            </span>
+                        </div>
+
+                        <div class="artist-content">
+                            <h5>Zenith</h5>
+                            <p>18.1M Monthly Listeners</p>
+                            <div class="artist-footer">
+                                <button class="follow-btn">
+                                    Follow
+                                </button>
+                                <button class="artist-play">
+                                    <i class="bi bi-play-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--================================
+        STATS SECTION
+=================================-->
+    <section class="stats-section py-5" id="stats">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Stat 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card glass-card">
+                        <i class="bi bi-music-note-beamed stat-icon"></i>
+                        <h2 class="counter">50M+</h2>
+                        <p>Total Songs</p>
+                    </div>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card glass-card">
+                        <i class="bi bi-person-circle stat-icon"></i>
+                        <h2 class="counter">500K+</h2>
+                        <p>Artists</p>
+                    </div>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card glass-card">
+                        <i class="bi bi-globe2 stat-icon"></i>
+                        <h2 class="counter">180+</h2>
+                        <p>Countries</p>
+                    </div>
+                </div>
+                <!-- Stat 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card glass-card">
+                        <i class="bi bi-headphones stat-icon"></i>
+                        <h2 class="counter">99.9%</h2>
+                        <p>Listening Quality</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--================================
+        MOBILE APP
+=================================-->
+    <section class="app-section py-5" id="app">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <!-- Left Content -->
+                <div class="col-lg-6">
+
+                    <span class="badge-chip">
+                        <i class="bi bi-phone"></i>
+                        Mobile Experience
+                    </span>
+
+                    <h2 class="section-title text-start mt-4">
+                        Your Music,
+                        <span>Anywhere</span>
+                    </h2>
+                    <p class="section-text text-start m-0">
+                        Enjoy unlimited streaming with our beautifully designed mobile app.
+                        Listen offline, create playlists, and discover new artists wherever you go.
+                    </p>
+                    <div class="app-features mt-5">
+
+                        <div class="feature-item">
+                            <i class="bi bi-download"></i>
+                            Offline Listening
+                        </div>
+
+                        <div class="feature-item">
+                            <i class="bi bi-lightning-charge"></i>
+                            Lightning Fast Streaming
+                        </div>
+
+                        <div class="feature-item">
+                            <i class="bi bi-headphones"></i>
+                            HD Audio Quality
+                        </div>
+
+                        <div class="feature-item">
+                            <i class="bi bi-cloud-arrow-down"></i>
+                            Smart Downloads
+                        </div>
+                    </div>
+                    <div class="hero-buttons mt-5">
+                        <a href="#" class="primary-btn">
+                            <i class="bi bi-google-play"></i>
+                            Google Play
+                        </a>
+                        <a href="#" class="secondary-btn">
+                            <i class="bi bi-apple"></i>
+                            App Store
+                        </a>
+                    </div>
+                </div>
+                <!-- Right Image -->
+                <div class="col-lg-6 text-center">
+                    <div class="phone-mockup">
+                        <img src="assets/images/mobile-app.png" alt="Mobile App">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--================================
+        WHY CHOOSE US
+=================================-->
+
+    <section class="why-choose py-5" id="features">
+
+        <div class="container">
+
+            <!-- Section Header -->
+            <div class="text-center mb-5">
+
+                <span class="badge-chip">
+                    <i class="bi bi-stars"></i>
+                    Why EchoTune
+                </span>
+
+                <h2 class="section-title mt-4">
+                    Everything You Need
+                    <span>In One Place</span>
+                </h2>
+
+                <p class="section-text">
+                    Experience music like never before with powerful features
+                    designed to make every listening session unforgettable.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Feature 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card glass-card">
+
+                        <div class="feature-icon">
+                            <i class="bi bi-headphones"></i>
+                        </div>
+
+                        <h4>HD Audio</h4>
+
+                        <p>
+                            Crystal clear sound quality for the best music experience.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card glass-card">
+
+                        <div class="feature-icon">
+                            <i class="bi bi-lightning-charge"></i>
+                        </div>
+
+                        <h4>Fast Streaming</h4>
+
+                        <p>
+                            Enjoy seamless playback without interruptions.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card glass-card">
+
+                        <div class="feature-icon">
+                            <i class="bi bi-heart"></i>
+                        </div>
+
+                        <h4>Personalized Picks</h4>
+
+                        <p>
+                            Recommendations tailored to your taste.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card glass-card">
+
+                        <div class="feature-icon">
+                            <i class="bi bi-cloud-arrow-down"></i>
+                        </div>
+
+                        <h4>Offline Mode</h4>
+
+                        <p>
+                            Download playlists and enjoy music anywhere.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card glass-card">
+
+                        <div class="feature-icon">
+                            <i class="bi bi-globe2"></i>
+                        </div>
+
+                        <h4>Global Charts</h4>
+
+                        <p>
+                            Discover trending songs from around the world.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card glass-card">
+
+                        <div class="feature-icon">
+                            <i class="bi bi-shield-lock"></i>
+                        </div>
+
+                        <h4>Secure Account</h4>
+
+                        <p>
+                            Your playlists and personal data stay protected.
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!--================================
+        TESTIMONIALS
+=================================-->
+
+    <section class="testimonials py-5" id="reviews">
+
+        <div class="container">
+
+            <!-- Section Header -->
+            <div class="trending-header">
+                <div>
+
+                    <span class="badge-chip">
+                        <i class="bi bi-chat-quote-fill"></i>
+                        User Reviews
+                    </span>
+
+                    <h2 class="section-title">
+                        What Our
+                        <span>Listeners Say</span>
+                    </h2>
+
+                    <p class="section-text">
+                        Thousands of music lovers trust EchoTune every day.
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+
+                <!-- Review 1 -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="testimonial-card glass-card">
+
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+
+                        <p class="review-text">
+                            “EchoTune completely changed the way I discover music.
+                            The interface is clean, fast, and beautiful.”
+                        </p>
+                        <div class="review-user">
+                            <img src="assets/images/user-1.jpg" alt="User">
+                            <div>
+
+                                <h6>Emily Carter</h6>
+
+                                <span>Premium Member</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card glass-card">
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="review-text">
+                            “Amazing playlists and fantastic recommendations.
+                            It feels incredibly smooth to use.”
+                        </p>
+                        <div class="review-user">
+                            <img src="assets/images/user-2.jpg" alt="User">
+
+                            <div>
+                                <h6>James Wilson</h6>
+
+                                <span>Music Creator</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="testimonial-card glass-card">
+
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="review-text">
+                            “Offline mode and HD sound quality make EchoTune
+                            my favorite music platform.”
+                        </p>
+                        <div class="review-user">
+                            <img src="assets/images/user-3.jpg" alt="User">
+
+                            <div>
+
+                                <h6>Sophia Brown</h6>
+
+                                <span>Verified Listener</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--================================
+        PRICING PLANS
+=================================-->
+
+    <section class="pricing py-5" id="pricing">
+
+        <div class="container">
+
+            <!-- Section Header -->
+            <div class="text-center mb-5">
+
+                <span class="badge-chip">
+                    <i class="bi bi-gem"></i>
+                    Pricing Plans
+                </span>
+
+                <h2 class="section-title mt-4">
+                    Choose Your
+                    <span>Perfect Plan</span>
+                </h2>
+
+                <p class="section-text">
+                    Whether you're a casual listener or a true music lover,
+                    we have a plan designed just for you.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Free -->
+                <div class="col-lg-4">
+
+                    <div class="pricing-card glass-card">
+
+                        <h5>Free</h5>
+
+                        <h2>$0 <span>/month</span></h2>
+
+                        <ul>
+
+                            <li><i class="bi bi-check-circle-fill"></i> Limited Streaming</li>
+
+                            <li><i class="bi bi-check-circle-fill"></i> Basic Playlists</li>
+
+                            <li><i class="bi bi-check-circle-fill"></i> Ads Supported</li>
+
+                            <li><i class="bi bi-check-circle-fill"></i> Standard Audio</li>
+
+                        </ul>
+
+                        <a href="#" class="secondary-btn w-100">
+                            Get Started
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Premium -->
+                <div class="col-lg-4">
+
+                    <div class="pricing-card pricing-active glass-card">
+
+                        <span class="popular-badge">
+                            Most Popular
+                        </span>
+
+                        <h5>Premium</h5>
+
+                        <h2>$9.99 <span>/month</span></h2>
+
+                        <ul>
+
+                            <li><i class="bi bi-check-circle-fill"></i> Unlimited Streaming</li>
+
+                            <li><i class="bi bi-check-circle-fill"></i> Offline Downloads</li>
+
+                            <li><i class="bi bi-check-circle-fill"></i> HD Audio</li>
+
+                            <li><i class="bi bi-check-circle-fill"></i> No Ads</li>
+
+                            <li><i class="bi bi-check-circle-fill"></i> Smart Recommendations</li>
+
+                        </ul>
+
+                        <a href="#" class="primary-btn w-100">
+                            Go Premium
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Family -->
+                <div class="col-lg-4">
+
+                    <div class="pricing-card glass-card">
+
+                        <h5>Family</h5>
+
+                        <h2>$14.99 <span>/month</span></h2>
+
+                        <ul>
+
+                            <li><i class="bi bi-check-circle-fill"></i> 6 Premium Accounts</li>
+
+                            <li><i class="bi bi-check-circle-fill"></i> Family Mix</li>
+
+                            <li><i class="bi bi-check-circle-fill"></i> Offline Mode</li>
+
+                            <li><i class="bi bi-check-circle-fill"></i> HD Audio</li>
+
+                        </ul>
+
+                        <a href="#" class="secondary-btn w-100">
+                            Choose Plan
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!--================================
+            FOOTER
+=================================-->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row gy-5">
+
+                <!-- Logo -->
+                <div class="col-lg-4">
+
+                    <a href="#" class="footer-logo">
+
+                        <i class="bi bi-soundwave"></i>
+
+                        EchoTune
+
+                    </a>
+
+                    <p class="footer-text">
+
+                        Discover millions of songs, create playlists,
+                        and enjoy your favorite music with a modern
+                        streaming experience.
+
+                    </p>
+
+                    <div class="social-links">
+
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+
+                    </div>
+
+                </div>
+
+                <!-- Quick Links -->
+
+                <div class="col-lg-2 col-md-4">
+
+                    <h5>Explore</h5>
+
+                    <ul>
+
+                        <li><a href="#">Home</a></li>
+
+                        <li><a href="#">Trending</a></li>
+
+                        <li><a href="#">Artists</a></li>
+
+                        <li><a href="#">Playlists</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Support -->
+
+                <div class="col-lg-2 col-md-4">
+
+                    <h5>Support</h5>
+
+                    <ul>
+
+                        <li><a href="#">Help Center</a></li>
+
+                        <li><a href="#">Privacy</a></li>
+
+                        <li><a href="#">Terms</a></li>
+
+                        <li><a href="#">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Newsletter -->
+
+                <div class="col-lg-4">
+
+                    <h5>Newsletter</h5>
+
+                    <p class="footer-text">
+
+                        Subscribe to receive the latest music updates.
+
+                    </p>
+
+                    <form class="newsletter">
+
+                        <input type="email" placeholder="Enter your email">
+
+                        <button type="submit">
+
+                            <i class="bi bi-send-fill"></i>
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © 2026 EchoTune. All Rights Reserved.
+
+                </p>
+
+                <p>
+
+                    Designed with ❤️ by EchoTune Team
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
